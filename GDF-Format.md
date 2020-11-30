@@ -1,6 +1,6 @@
 # GDF Format
 
-GDF is the file formate used by [The Graph Exploration System (GUESS)](http://graphexploration.cond.org/) . It is build similar to a database table or <abbr title="comma seperated file">CSV</abbr>.Both edge and node data is defined in a single file, each initiated by their respective headers. Each element (i.e. node or edge) is on a line and values are separated by coma.Node definition is started by "nodedef> name" and edge definition by "edgedef> name". 
+GDF is the file formate used by [The Graph Exploration System (GUESS)](http://graphexploration.cond.org/) . It is build similar to a database table or <abbr title="comma seperated file">CSV</abbr>. Both edge and node data is defined in a single file, each initiated by their respective headers. Each element (i.e. node or edge) is on a line and values are separated by coma.Node definition is started by "nodedef> name" and edge definition by "edgedef> name". 
 
 The pre-defined columns in the node definition are :    
 > *    x – a double representing the node’s x location (default: 0.0) 
